@@ -1,0 +1,32 @@
+/* STARFORGE — the page around the canvas: a black stage, the game centred and
+   scaled to the window, nothing else on screen. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #02030a;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  width: min(100vw, calc(100vh * 1280 / 720));
+  height: min(100vh, calc(100vw * 720 / 1280));
+  display: block;
+  background: #05060f;
+}
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
